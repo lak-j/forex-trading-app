@@ -14,7 +14,18 @@ def home():
 
 # GET all trades
 @app.route('/api/data', methods=['GET'])
-def get_data():
+def get_data():from flask import Flask, jsonify, request
+from flask_cors import CORS # 1. Import CORS
+
+app = Flask(__name__)
+CORS(app) # 2. Enable CORS for all routes
+
+@app.route('/api/trade', methods=['POST'])
+def trade():
+    data = request.json
+    # Your logic for buy/sell here
+    return jsonify({"status": "success", "message": f"{data['type']} order placed"})
+
     return jsonify(portfolio)
 
 # POST trade

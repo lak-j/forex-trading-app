@@ -37,4 +37,25 @@
       };
     };
   };
-}
+}nix
+# inside .idx/dev.nix
+idx.previews = {
+  enable = true;
+  previews = {
+    backend = {
+      command = [
+        "python3"
+        "app.py"nix
+env = {
+  VITE_IDX_WORKSPACE_NAME = "$IDX_WORKSPACE_NAME";
+};
+
+        "--host"
+        "0.0.0.0" # Required for the proxy to work
+        "--port"
+        "5000"
+      ];
+      manager = "web";
+    };
+  };
+};
