@@ -1,1 +1,3 @@
-Flask
+flask
+flask-cors
+forex-python

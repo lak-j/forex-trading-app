@@ -1,0 +1,126 @@
+[
+    {
+        "id": 1,
+        "pair": "EUR/USD",
+        "amount": 1000.0,
+        "type": "Buy",
+        "entry_price": 1.1433,
+        "status": "closed",
+        "close_price": 1.1734,
+        "profit": 30.1
+    },
+    {
+        "id": 2,
+        "pair": "EUR/USD",
+        "amount": 1000.0,
+        "type": "Sell",
+        "entry_price": 1.4356,
+        "status": "closed",
+        "close_price": 1.0529,
+        "profit": 382.7
+    },
+    {
+        "id": 3,
+        "pair": "EUR/USD",
+        "amount": 100.0,
+        "type": "Buy",
+        "entry_price": 1.1135,
+        "status": "open"
+    },
+    {
+        "id": 4,
+        "pair": "EUR/USD",
+        "amount": 100.0,
+        "type": "Buy",
+        "entry_price": 1.4274,
+        "status": "open"
+    },
+    {
+        "id": 5,
+        "pair": "EUR/USD",
+        "amount": 100.0,
+        "type": "Sell",
+        "entry_price": 1.1375,
+        "status": "open"
+    },
+    {
+        "id": 6,
+        "pair": "BTC/USD",
+        "amount": 1000.0,
+        "type": "Buy",
+        "entry_price": 68835.8121,
+        "status": "open"
+    },
+    {
+        "id": 7,
+        "pair": "EUR/USD",
+        "amount": 1000.0,
+        "type": "Sell",
+        "entry_price": 1.1423,
+        "status": "open"
+    },
+    {
+        "id": 8,
+        "pair": "EUR/USD",
+        "amount": 1000.0,
+        "type": "Buy",
+        "entry_price": 1.5315,
+        "status": "open"
+    },
+    {
+        "id": 9,
+        "pair": "EUR/USD",
+        "amount": 1000.0,
+        "type": "Buy",
+        "entry_price": 1.4133,
+        "status": "open"
+    },
+    {
+        "id": 10,
+        "pair": "EUR/USD",
+        "amount": 1000.0,
+        "type": "Buy",
+        "entry_price": 1.3406,
+        "status": "open"
+    },
+    {
+        "id": 11,
+        "pair": "EUR/USD",
+        "amount": 1000.0,
+        "type": "Sell",
+        "entry_price": 1.3528,
+        "status": "open"
+    },
+    {
+        "id": 12,
+        "pair": "BTC/USD",
+        "amount": 1000.0,
+        "type": "Buy",
+        "entry_price": 65962.9945,
+        "status": "open"
+    },
+    {
+        "id": 13,
+        "pair": "EUR/USD",
+        "amount": 1000.0,
+        "type": "Buy",
+        "entry_price": 1.5859,
+        "status": "open"
+    },
+    {
+        "id": 14,
+        "pair": "EUR/USD",
+        "amount": 1000.0,
+        "type": "Buy",
+        "entry_price": 1.1823,
+        "status": "open"
+    },
+    {
+        "id": 15,
+        "pair": "EUR/USD",
+        "amount": 1000.0,
+        "type": "Sell",
+        "entry_price": 1.4354,
+        "status": "open"
+    }
+]
